@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Franz Embuscado | Portfolio</title>
+	<link rel="icon" type="image/jpg" href="../images/favicon.jpg">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../css/home.css">
+	<link rel="stylesheet" href="../css/about.css">
+	<link rel="stylesheet" href="../css/projects.css">
+	<link rel="stylesheet" href="../css/skills.css">
+	<link rel="stylesheet" href="../css/certificates.css">
+	<link rel="stylesheet" href="../css/header.css">
+</head>
+
+<body>
+	<header class="topbar">
+		<a class="brand" href="#home">narp</a>
+		<nav class="main-nav" aria-label="Primary navigation">
+			<a href="#home">Home</a>
+			<a href="#about">About</a>
+			<a href="#skills">Skills</a>
+			<a href="#certificates">Certificates</a>
+			<a href="#project">Project</a>
+			<a href="#contact">Contact</a>
+		</nav>
+	</header>
+
+	<main>
+		<section id="home" class="hero">
+			<div class="hero-layout">
+				<div class="hero-copy">
+					<h1 class="hero-title" aria-label="Hi, I'm FRANZ">
+						<span style="--word-index: 0">Hi,</span>
+						<span style="--word-index: 1">I'm</span>
+						<span style="--word-index: 2">FRANZ</span>
+					</h1>
+					<p>Learning by building and breaking things, then slowly getting better at making them work.</p>
+					<div class="hero-actions">
+						<a href="#contact" class="hero-button">Contact Me</a>
+						<a href="#project" class="hero-button">Projects</a>
+						<a href="#certificates" class="hero-button">Certificate</a>
+					</div>
+				</div>
+
+				<div class="portrait-wrap">
+					<svg class="circular-text-ring" viewBox="0 0 100 100" aria-hidden="true">
+						<defs>
+							<path id="portrait-circle-path" d="M 50,50 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0">
+							</path>
+						</defs>
+						<text>
+							<textPath href="#portrait-circle-path">COMPUTER SCIENCE • COMPUTER SCIENCE • COMPUTER
+								SCIENCE • </textPath>
+						</text>
+					</svg>
+
+					<div class="portrait-ring">
+						<img src="../images/Face.png" alt="Portrait photo">
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about-section">
+			<h2>WHO AM I?</h2>
+			<p>Hello, I am Franz Embuscado, a Computer Science student focused on building and improving projects
+				through hands-on work. I build things that I am curious about, learning by exploring ideas, solving
+				problems, and refining each project over time to better understand how things work.</p>
+		</section>
+
+		<section id="skills" class="skills-section">
+			<h2>TECH STACK</h2>
+
+			<div class="skills-grid">
+				<article class="skill-card">
+					<h3>Back End Development</h3>
+					<div class="skill-items">
+						<div class="skill-item">
+							<img src="../images/PythonNew.png" alt="Python logo">
+							<p>Python</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/Java.PNG" alt="Java logo">
+							<p>Java</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/PHP.PNG" alt="PHP logo">
+							<p>PHP</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/Django-Logo.png" alt="Django logo" style="width: 85px; height: 85px;">
+							<p>Django</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/Laravel.svg.webp" alt="Laravel logo" style="width: 60px; height: 60px;">
+							<p>Laravel</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="skill-card">
+					<h3>Frontend Development</h3>
+					<div class="skill-items">
+						<div class="skill-item">
+							<img src="../images/CSS.PNG" alt="CSS logo">
+							<p>CSS</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/HTML.PNG" alt="HTML logo">
+							<p>HTML</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/JavaScript.PNG" alt="JavaScript logo">
+							<p>JavaScript</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/React-icon.svg.webp" alt="React logo"
+								style="width: 60px; height: 60px;">
+							<p>React</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/MUI.png" alt="MUI logo" style="width: 80px; height: 80px;">
+							<p>MUI</p>
+						</div>
+					</div>
+				</article>
+
+				<article class="skill-card skill-card-centered">
+					<h3>UI/UX Design</h3>
+					<div class="skill-items skill-items-single">
+						<div class="skill-item">
+							<img src="../images/Figma.PNG" alt="Figma logo">
+							<p>Figma</p>
+						</div>
+						<div class="skill-item">
+							<img src="../images/Photoshop.png" alt="Photoshop logo">
+							<p>Photoshop</p>
+						</div>
+					</div>
+				</article>
+			</div>
+		</section>
+
+		<section id="certificates" class="certificates-section">
+			<h2>Certificates</h2>
+			<p class="certificates-lead">A quick look at my latest certifications.</p>
+
+			<div class="certificates-carousel" aria-label="Certificates carousel" aria-roledescription="carousel">
+				<div class="certificates-track">
+					<article class="certificate-slide" data-certificate-slide>
+						<img src="../images/CCNA Cisco Certificate.png" alt="CCNA Cisco Certificate">
+						<div class="certificate-slide-footer">
+							<h3>CCNA Cisco Certificate</h3>
+							<a class="certificate-button" href="../images/CCNA Cisco Certificate.png" target="_blank"
+								rel="noopener noreferrer">View Certificate</a>
+						</div>
+					</article>
+
+					<article class="certificate-slide" data-certificate-slide>
+						<img src="../images/Infinity Hub Certificate.png" alt="Infinity Hub OJT Certificate">
+						<div class="certificate-slide-footer">
+							<h3>Infinity Hub OJT Certificate</h3>
+							<a class="certificate-button" href="../images/Infinity Hub Certificate.png" target="_blank"
+								rel="noopener noreferrer">View Certificate</a>
+						</div>
+					</article>
+					<article class="certificate-slide" data-certificate-slide>
+						<img src="../images/UIUX Certificate.png" alt="UI/UX Certificate">
+						<div class="certificate-slide-footer">
+							<h3>UI/UX Certificate</h3>
+							<a class="certificate-button" href="../images/UIUX Certificate.png" target="_blank"
+								rel="noopener noreferrer">View Certificate</a>
+						</div>
+					</article>
+
+				</div>
+				<div class="certificates-controls">
+					<button type="button" class="carousel-nav-btn" data-carousel-prev
+						aria-label="Show previous certificate">&#10094;</button>
+					<div class="carousel-dots" role="tablist" aria-label="Select certificate slide"></div>
+					<button type="button" class="carousel-nav-btn" data-carousel-next
+						aria-label="Show next certificate">&#10095;</button>
+				</div>
+			</div>
+		</section>
+
+		<section id="project" class="projects-section">
+			<h2 class="projects-heading">Projects</h2>
+
+			<div class="project-list">
+				<article class="project-item">
+					<div class="project-index">01</div>
+					<div class="project-body">
+						<h3 class="project-title"><a href="../TGP/templates/landingpage/landingpage.html"
+								target="_blank" rel="noopener noreferrer"
+								aria-label="Open The Generics Pharmacy frontend landing page">The Generics Pharmacy |
+								Inventory System</a></h3>
+						<p class="project-description">Role: Fullstack, UI/UX Designer</p>
+						<div class="project-meta">3rd Year | Software Engineering Project | Full System</div>
+						<p class="project-description">First full system project that was done individually, created an
+							inventory system for a pharmacy with FIFO logic and an expiration tracker.</p>
+					</div>
+					<a class="project-visual" data-label="TGP" href="../TGP/templates/landingpage/landingpage.html"
+						target="_blank" rel="noopener noreferrer"
+						aria-label="Open The Generics Pharmacy frontend landing page" title="Open Frontend">
+						<img src="../images/TGP BG.jpg" alt="The Generics Pharmacy inventory system background">
+					</a>
+				</article>
+
+				<article class="project-item">
+					<div class="project-index">02</div>
+					<div class="project-body">
+						<h3 class="project-title"><a
+								href="https://www.figma.com/design/U30K7yprZhAYC6Hqz7sAgn/Minecraft-Companion-App?node-id=0-1&t=Ng86AnRhE3e2FuUH-1"
+								target="_blank" rel="noopener noreferrer"
+								aria-label="Open Minecraft Companion App design in Figma">Minecraft Companion App |
+								UI/UX Competition</a></h3>
+						<p class="project-description">Role: UI/UX Designer</p>
+						<div class="project-meta">2nd Year | IT Week UI/UX Competition | Design</div>
+						<p class="project-description">First Figma solo project and first time using Figma to design an
+							app.</p>
+					</div>
+					<a class="project-visual" data-label="MINECRAFT COMPANION APP"
+						href="https://www.figma.com/design/U30K7yprZhAYC6Hqz7sAgn/Minecraft-Companion-App?node-id=0-1&t=Ng86AnRhE3e2FuUH-1"
+						target="_blank" rel="noopener noreferrer"
+						aria-label="Open Minecraft Companion App design in Figma">
+						<img src="../images/MC BG.png" alt="Minecraft companion app background">
+					</a>
+				</article>
+
+				<article class="project-item">
+					<div class="project-index">03</div>
+					<div class="project-body">
+						<h3 class="project-title"><a
+								href="https://www.figma.com/design/DAC2pZ0ToD93SvoLGHgIDc/Mock-Up-Website-Design-DPWH?node-id=0-1&t=Q4546rASB3RKFu9V-1"
+								target="_blank" rel="noopener noreferrer" aria-label="Open DPWH redesign in Figma">DPWH
+								Website Redesign | Website Redesign</a></h3>
+						<p class="project-description">Role: UI/UX Designer</p>
+						<div class="project-meta">2nd Year | Event Driven Programming Project | Website Redesign</div>
+						<p class="project-description">Redesigning of a Government Website to have a more modern look
+							and easier navigation.</p>
+					</div>
+					<a class="project-visual" data-label="DPWH"
+						href="https://www.figma.com/design/DAC2pZ0ToD93SvoLGHgIDc/Mock-Up-Website-Design-DPWH?node-id=0-1&t=Q4546rASB3RKFu9V-1"
+						target="_blank" rel="noopener noreferrer" aria-label="Open DPWH redesign in Figma">
+						<img src="../images/DPWH BG.jpg" alt="DPWH website redesign background">
+					</a>
+				</article>
+
+				<article class="project-item">
+					<div class="project-index">04</div>
+					<div class="project-body">
+						<h3 class="project-title"><a class="project-title-wip" href="#project"
+								aria-label="Hobby Tracker project is still in WIP">Hobby Tracker | Tracker <span
+									class="project-wip-badge" aria-hidden="true">🚧 WIP</span></a></h3>
+						<div class="project-meta">Personal Project | Hobby Tracker</div>
+						<p class="project-description">A Hobby Tracker that help's me track all of my hobbies i.e.
+							Game's, Show's, and Etc.</p>
+					</div>
+					<a class="project-visual project-visual-wip" data-label="TRACKER" href="#project"
+						aria-label="Hobby Tracker project is still in WIP" title="🚧 Still in WIP">
+						<img src="../images/WIP.jpg" alt="DPWH website redesign background">
+					</a>
+				</article>
+
+				<article class="project-item">
+					<div class="project-index">05</div>
+					<div class="project-body">
+						<h3 class="project-title"><a href="#project" aria-label="Task Management | Team Management">Task
+								Management | Team Management</a></h3>
+						<p class="project-description">Role: Fullstack, Lead UI/UX Designer, QA</p>
+						<div class="project-meta">3rd Year | OJT Project | Prject Management</div>
+						<p class="project-description">A team task management project where it helps you Plan, track,
+							and deliver work with clarity using Kanban and Scrum boards.</p>
+					</div>
+					<a class="project-visual" data-label="TAGURO" href="https://taguro.manpromanagement.com/"
+						target="_blank" rel="noopener noreferrer" aria-label="Task Management | Team Management">
+						<img src="../images/Taguro.png" alt="Task Management background">
+					</a>
+				</article>
+
+				<article class="project-item">
+					<div class="project-index">06</div>
+					<div class="project-body">
+						<h3 class="project-title"><a href="#project" aria-label="Image PDF compiler">Image PDF
+								compiler</a></h3>
+						<p class="project-description">Role: Fullstack, UI/UX Designer</p>
+						<div class="project-meta">Personal Project | PDF Compiler</div>
+						<p class="project-description">A lightweight offline Windows desktop application that combines
+							multiple photos or scanned document pages into a single PDF through a simple, high-contrast
+							interface designed for non-technical and elderly users.
+					</div>
+					<a class="project-visual" data-label="COMPILER" href="#project" aria-label="Image PDF compiler">
+						<img src="../images/WIP.jpg" alt="Image PDF compiler background">
+					</a>
+				</article>
+
+			</div>
+		</section>
+
+		<section id="contact" class="contact-section">
+			<h2>Contact Me</h2>
+			<p>You can reach me through these links:</p>
+			<div class="contact-links" aria-label="Contact links">
+				<a href="https://www.facebook.com/franzsedrick" target="_blank" rel="noopener noreferrer">Facebook</a>
+				<a href="https://github.com/fsfembuscado" target="_blank" rel="noopener noreferrer">GitHub</a>
+				<button type="button" class="contact-copy-button"
+					data-copy-email="fsfembuscado@addu.edu.ph">fsfembuscado@addu.edu.ph</button>
+				<button type="button" class="contact-copy-button"
+					data-copy-email="embuscadofranz@gmail.com">embuscadofranz@gmail.com</button>
+			</div>
+		</section>
+	</main>
+	<div id="copy-toast" class="copy-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+	<script src="../js/nav-active.js"></script>
+	<script src="../js/certificates-carousel.js"></script>
+	<script src="../js/copy-email.js"></script>
+</body>
+
+</html>
