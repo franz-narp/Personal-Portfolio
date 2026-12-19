@@ -21,9 +21,90 @@ html.lenis body {
     overflow: hidden;
 }
 
+/* Continuous Wave Gradient Background (current color scheme) */
+body {
+    background: var(--bg-deep, #020617);
+    position: relative;
+}
+
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::before {
+    background: linear-gradient(
+        135deg,
+        #020617 0%,
+        #020617 24%,
+        #050c22 37%,
+        #0a1533 50%,
+        #050c22 63%,
+        #020617 76%,
+        #020617 100%
+    );
+    background-size: 320% 320%;
+    background-position: 100% 100%;
+    animation: wave-diagonal-lr 16s linear infinite;
+}
+
+body::after {
+    background: linear-gradient(
+        130deg,
+        transparent 0%,
+        transparent 34%,
+        rgba(11, 23, 54, 0.24) 45%,
+        rgba(14, 30, 68, 0.34) 50%,
+        rgba(11, 23, 54, 0.24) 55%,
+        transparent 66%,
+        transparent 100%
+    );
+    background-size: 300% 300%;
+    background-position: 100% 100%;
+    animation: wave-diagonal-lr-soft 24s linear infinite;
+}
+
+@keyframes wave-diagonal-lr {
+    0% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+@keyframes wave-diagonal-lr-soft {
+    0% {
+        background-position: 100% 100%;
+        opacity: 0.65;
+    }
+
+    50% {
+        opacity: 1;
+    }
+
+    100% {
+        background-position: 0% 0%;
+        opacity: 0.65;
+    }
+}
+
 /* Clip only horizontal bleed inside main so pinned ScrollTriggers stay intact */
 main {
+    position: relative;
+    z-index: 1;
     overflow-x: clip;
+}
+
+/* Remove hard cut-off borders between sections for seamless continuity */
+main > section + section,
+.contact-section {
+    border-top: none;
 }
 
 /* Subtle section eyebrow kicker */
@@ -91,7 +172,7 @@ main {
 .hero-fade-curtain {
     position: absolute;
     inset: 0;
-    background: #020617;
+    background: radial-gradient(circle at center, rgba(2, 6, 23, 0.48) 0%, rgba(2, 6, 23, 0.14) 100%);
     opacity: 0;
     pointer-events: none;
     z-index: 4;
@@ -181,7 +262,7 @@ main {
         min-height: 100vh;
         justify-content: center;
         overflow: hidden;
-        background: radial-gradient(circle at center, rgba(15, 23, 42, 0.65) 0%, #020617 85%);
+        background: transparent;
     }
 
     html.ananta-scroll-active:not(.animations-disabled) #about .about-wordmark span {
@@ -345,7 +426,7 @@ main {
         flex-direction: column;
         justify-content: space-between;
         overflow: hidden;
-        background: linear-gradient(180deg, #020617 0%, #081229 50%, #020617 100%);
+        background: transparent;
     }
 
     html.ananta-scroll-active:not(.animations-disabled) #project .projects-hud {
@@ -1160,6 +1241,8 @@ html.animations-disabled .about-wordmark span::after {
     display: none;
 }
 
+html.animations-disabled body::before,
+html.animations-disabled body::after,
 html.animations-disabled .circular-text-ring,
 html.animations-disabled .hero-scroll-cue-line {
     animation: none;
@@ -1187,6 +1270,8 @@ html.animations-disabled .hero-scroll-cue-line {
         display: none;
     }
 
+    body::before,
+    body::after,
     .hero-scroll-cue-line {
         animation: none;
     }
