@@ -21,6 +21,63 @@ html.lenis body {
     overflow: hidden;
 }
 
+/* ==========================================================================
+   Custom Minimal Dark Scrollbar (matches #020617 + #ff3333 palette)
+   ========================================================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.24);
+    border-radius: 999px;
+    border: 2px solid #020617;
+    background-clip: padding-box;
+    transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(244, 247, 255, 0.4);
+    border: 2px solid #020617;
+    background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:active {
+    background: rgba(255, 51, 51, 0.72);
+    border: 2px solid #020617;
+    background-clip: padding-box;
+}
+
+::-webkit-scrollbar-corner {
+    background: #020617;
+}
+
+.ananta-side-nav-panel::-webkit-scrollbar {
+    width: 6px;
+}
+
+.ananta-side-nav-panel::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.ananta-side-nav-panel::-webkit-scrollbar-thumb {
+    border-color: transparent;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+    html,
+    .ananta-side-nav-panel {
+        scrollbar-width: thin;
+        scrollbar-color: rgba(148, 163, 184, 0.28) #020617;
+    }
+}
+
 /* Continuous Wave Gradient Background (current color scheme) */
 body {
     background: var(--bg-deep, #020617);
