@@ -1,4 +1,8 @@
 (function () {
+    if (window.__anantaScrollManaged) {
+        return;
+    }
+
     const navLinks = Array.from(document.querySelectorAll('.main-nav a[href^="#"]'));
     const heroSection = document.getElementById('home');
     const heroTitle = document.querySelector('.hero-title');

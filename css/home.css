@@ -21,16 +21,17 @@ body {
 }
 
 .hero {
-    width: min(100%, 1450px);
-    margin: 0 auto;
-    padding: 54px 18px 28px;
-    min-height: calc(100vh - 58px);
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 92px clamp(20px, 6vw, 80px) 64px;
     display: flex;
     align-items: center;
 }
 
 .hero-layout {
-    width: 100%;
+    width: min(100%, 1450px);
+    margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr auto;
     align-items: center;
@@ -64,6 +65,14 @@ body {
 
 .hero-title span + span {
     margin-left: 0.28em;
+}
+
+html.animations-disabled .hero-title span,
+html.animations-disabled .hero-title.is-animated span {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    animation: none;
 }
 
 .portrait-wrap {
@@ -308,7 +317,7 @@ body {
 
 @media (max-width: 700px) {
     .hero {
-        padding-top: 40px;
+        padding: 108px 18px 52px;
     }
 
     .hero h1 {
