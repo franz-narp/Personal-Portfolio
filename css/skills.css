@@ -47,12 +47,14 @@
     flex-direction: column;
     align-items: center;
     gap: 9px;
+    perspective: 700px;
 }
 
 .skill-item img {
     width: min(100%, 97px);
     height: 97px;
     object-fit: contain;
+    transform-style: preserve-3d;
     transition: transform 0.28s ease, filter 0.28s ease;
 }
 
@@ -81,13 +83,29 @@
     animation-delay: 0.12s;
 }
 
+.skill-card:hover .skill-item:hover img,
 .skill-item:hover img {
-    transform: scale(1.12) rotate(-2deg);
-    filter: drop-shadow(0 4px 10px rgba(70, 130, 255, 0.32));
+    animation: icon-flip-360 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: 0s;
+    filter: drop-shadow(0 6px 14px rgba(70, 130, 255, 0.42));
 }
 
 .skill-item:hover p {
     color: var(--text-primary);
+}
+
+@keyframes icon-flip-360 {
+    0% {
+        transform: translateY(0) scale(1) rotateY(0deg);
+    }
+
+    50% {
+        transform: translateY(-6px) scale(1.1) rotateY(180deg);
+    }
+
+    100% {
+        transform: translateY(-3px) scale(1.06) rotateY(360deg);
+    }
 }
 
 @keyframes icon-pop {
