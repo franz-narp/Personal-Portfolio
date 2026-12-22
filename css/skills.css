@@ -90,6 +90,15 @@
     filter: drop-shadow(0 6px 14px rgba(70, 130, 255, 0.42));
 }
 
+.skill-item img.skill-icon-invert {
+    filter: invert(1);
+}
+
+.skill-card:hover .skill-item:hover img.skill-icon-invert,
+.skill-item:hover img.skill-icon-invert {
+    filter: invert(1) drop-shadow(0 6px 14px rgba(70, 130, 255, 0.42));
+}
+
 .skill-item:hover p {
     color: var(--text-primary);
 }
