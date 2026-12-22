@@ -62,6 +62,8 @@
 	<link rel="icon" type="image/jpg" href="images/favicon.jpg">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+	<link rel="preload" as="image" href="images/Face.webp" fetchpriority="high">
 	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="css/home.css">
 	<link rel="stylesheet" href="css/about.css">
@@ -205,7 +207,8 @@
 					</svg>
 
 					<div class="portrait-ring">
-						<img src="images/Face.png" alt="Portrait photo">
+						<img src="images/Face.webp" alt="Portrait photo" width="810" height="810"
+							fetchpriority="high" decoding="async">
 					</div>
 				</div>
 			</div>
@@ -241,24 +244,27 @@
 						<h3>Back End Development</h3>
 						<div class="skill-items">
 							<div class="skill-item">
-								<img src="images/PythonNew.png" alt="Python logo">
+								<img src="images/PythonNew.webp" alt="Python logo" width="222" height="256"
+									loading="lazy" decoding="async">
 								<p>Python</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Java.PNG" alt="Java logo">
+								<img src="images/Java.webp" alt="Java logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>Java</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/PHP.PNG" alt="PHP logo">
+								<img src="images/PHP.webp" alt="PHP logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>PHP</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Django-Logo.png" alt="Django logo"
-									style="width: 85px; height: 85px;">
+								<img src="images/Django-Logo.webp" alt="Django logo" width="256" height="160"
+									loading="lazy" decoding="async" style="width: 85px; height: 85px;">
 								<p>Django</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Laravel.svg.webp" alt="Laravel logo"
+								<img src="images/Laravel.svg.webp" alt="Laravel logo" loading="lazy" decoding="async"
 									style="width: 60px; height: 60px;">
 								<p>Laravel</p>
 							</div>
@@ -271,28 +277,32 @@
 						<h3>Frontend Development</h3>
 						<div class="skill-items">
 							<div class="skill-item">
-								<img src="images/CSS.PNG" alt="CSS logo">
+								<img src="images/CSS.webp" alt="CSS logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>CSS</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/HTML.PNG" alt="HTML logo">
+								<img src="images/HTML.webp" alt="HTML logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>HTML</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/JavaScript.PNG" alt="JavaScript logo">
+								<img src="images/JavaScript.webp" alt="JavaScript logo" width="256"
+									height="243" loading="lazy" decoding="async">
 								<p>JavaScript</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/React-icon.svg.webp" alt="React logo"
+								<img src="images/React-icon.svg.webp" alt="React logo" loading="lazy" decoding="async"
 									style="width: 60px; height: 60px;">
 								<p>React</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/MUI.png" alt="MUI logo" style="width: 80px; height: 80px;">
+								<img src="images/MUI.png" alt="MUI logo" width="512" height="512" loading="lazy"
+									decoding="async" style="width: 80px; height: 80px;">
 								<p>MUI</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Tailwind Logo.svg" alt="Tailwind logo"
+								<img src="images/Tailwind Logo.svg" alt="Tailwind logo" loading="lazy" decoding="async"
 									style="width: 80px; height: 80px;">
 								<p>Tailwind</p>
 							</div>
@@ -305,16 +315,18 @@
 						<h3>Databases</h3>
 						<div class="skill-items">
 							<div class="skill-item">
-								<img src="images/SQL.png" alt="SQL logo">
+								<img src="images/SQL.webp" alt="SQL logo" width="256" height="119"
+									loading="lazy" decoding="async">
 								<p>SQL</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/MySQL.png" alt="MySQL logo">
+								<img src="images/MySQL.webp" alt="MySQL logo" width="256" height="160"
+									loading="lazy" decoding="async">
 								<p>MySQL</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/PostgreSQL.png" alt="PostgreSQL logo"
-									style="width: 78px; height: 78px;">
+								<img src="images/PostgreSQL.webp" alt="PostgreSQL logo" width="248"
+									height="256" loading="lazy" decoding="async" style="width: 78px; height: 78px;">
 								<p>PostgreSQL</p>
 							</div>
 						</div>
@@ -326,16 +338,18 @@
 						<h3>Tools &amp; Version Control</h3>
 						<div class="skill-items">
 							<div class="skill-item">
-								<img src="images/Git.svg" alt="Git logo" style="width: 74px; height: 74px;">
+								<img src="images/Git.svg" alt="Git logo" loading="lazy" decoding="async"
+									style="width: 74px; height: 74px;">
 								<p>Git</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/GitHub.png" class="skill-icon-invert" alt="GitHub logo"
-									style="width: 72px; height: 72px;">
+								<img src="images/GitHub.png" class="skill-icon-invert" alt="GitHub logo" width="294"
+									height="288" loading="lazy" decoding="async" style="width: 72px; height: 72px;">
 								<p>GitHub</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/XAMPP.png" alt="XAMPP logo" style="width: 74px; height: 74px;">
+								<img src="images/XAMPP.webp" alt="XAMPP logo" width="256" height="256"
+									loading="lazy" decoding="async" style="width: 74px; height: 74px;">
 								<p>XAMPP</p>
 							</div>
 						</div>
@@ -347,15 +361,18 @@
 						<h3>AI &amp; Machine Learning</h3>
 						<div class="skill-items">
 							<div class="skill-item">
-								<img src="images/Pandas.png" class="skill-icon-dark-fix" alt="Pandas logo">
+								<img src="images/Pandas.webp" class="skill-icon-dark-fix" alt="Pandas logo"
+									width="256" height="104" loading="lazy" decoding="async">
 								<p>Pandas</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/NumPy.png" alt="NumPy logo">
+								<img src="images/NumPy.webp" alt="NumPy logo" width="256" height="115"
+									loading="lazy" decoding="async">
 								<p>NumPy</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Scikit-learn.png" alt="Scikit-learn logo">
+								<img src="images/Scikit-learn.webp" alt="Scikit-learn logo" width="256"
+									height="138" loading="lazy" decoding="async">
 								<p>Scikit-learn</p>
 							</div>
 						</div>
@@ -367,11 +384,13 @@
 						<h3>UI/UX Design</h3>
 						<div class="skill-items skill-items-single">
 							<div class="skill-item">
-								<img src="images/Figma.PNG" alt="Figma logo">
+								<img src="images/Figma.webp" alt="Figma logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>Figma</p>
 							</div>
 							<div class="skill-item">
-								<img src="images/Photoshop.png" alt="Photoshop logo">
+								<img src="images/Photoshop.webp" alt="Photoshop logo" width="256" height="243"
+									loading="lazy" decoding="async">
 								<p>Photoshop</p>
 							</div>
 						</div>
@@ -390,27 +409,30 @@
 			<div class="certificates-carousel" aria-label="Certificates carousel" aria-roledescription="carousel">
 				<div class="certificates-track">
 					<article class="certificate-slide" data-certificate-slide>
-						<img src="images/CCNA Cisco Certificate.png" alt="CCNA Cisco Certificate">
+						<img src="images/CCNA Cisco Certificate.webp" alt="CCNA Cisco Certificate"
+							width="1238" height="839" loading="lazy" decoding="async">
 						<div class="certificate-slide-footer">
 							<h3>CCNA Cisco Certificate</h3>
-							<a class="certificate-button" href="images/CCNA Cisco Certificate.png" target="_blank"
+							<a class="certificate-button" href="images/CCNA Cisco Certificate.webp" target="_blank"
 								rel="noopener noreferrer">View Certificate</a>
 						</div>
 					</article>
 
 					<article class="certificate-slide" data-certificate-slide>
-						<img src="images/Infinity Hub Certificate.png" alt="Infinity Hub OJT Certificate">
+						<img src="images/Infinity Hub Certificate.webp" alt="Infinity Hub OJT Certificate"
+							width="1500" height="1091" loading="lazy" decoding="async">
 						<div class="certificate-slide-footer">
 							<h3>Infinity Hub OJT Certificate</h3>
-							<a class="certificate-button" href="images/Infinity Hub Certificate.png" target="_blank"
+							<a class="certificate-button" href="images/Infinity Hub Certificate.webp" target="_blank"
 								rel="noopener noreferrer">View Certificate</a>
 						</div>
 					</article>
 					<article class="certificate-slide" data-certificate-slide>
-						<img src="images/UIUX Certificate.png" alt="UI/UX Certificate">
+						<img src="images/UIUX Certificate.webp" alt="UI/UX Certificate" width="1199"
+							height="826" loading="lazy" decoding="async">
 						<div class="certificate-slide-footer">
 							<h3>UI/UX Certificate</h3>
-							<a class="certificate-button" href="images/UIUX Certificate.png" target="_blank"
+							<a class="certificate-button" href="images/UIUX Certificate.webp" target="_blank"
 								rel="noopener noreferrer">View Certificate</a>
 						</div>
 					</article>
@@ -458,7 +480,8 @@
 						</div>
 						<a class="project-visual" data-label="TAGURO" href="https://taguro.manpromanagement.com/"
 							target="_blank" rel="noopener noreferrer" aria-label="Task Management | Team Management">
-							<img src="images/Taguro.png" alt="Task Management background">
+							<img src="images/Taguro.webp" alt="Task Management background" width="1000"
+								height="500" loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -479,7 +502,8 @@
 						<a class="project-visual" data-label="TGP" href="TGP/templates/landingpage/landingpage.html"
 							target="_blank" rel="noopener noreferrer"
 							aria-label="Open The Generics Pharmacy frontend landing page" title="Open Frontend">
-							<img src="images/TGP BG.jpg" alt="The Generics Pharmacy inventory system background">
+							<img src="images/TGP BG.webp" alt="The Generics Pharmacy inventory system background"
+								width="612" height="408" loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -501,7 +525,8 @@
 							href="https://www.figma.com/design/U30K7yprZhAYC6Hqz7sAgn/Minecraft-Companion-App?node-id=0-1&t=Ng86AnRhE3e2FuUH-1"
 							target="_blank" rel="noopener noreferrer"
 							aria-label="Open Minecraft Companion App design in Figma">
-							<img src="images/MC BG.png" alt="Minecraft companion app background">
+							<img src="images/MC BG.webp" alt="Minecraft companion app background" width="750"
+								height="750" loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -523,7 +548,8 @@
 						<a class="project-visual" data-label="DPWH"
 							href="https://www.figma.com/design/DAC2pZ0ToD93SvoLGHgIDc/Mock-Up-Website-Design-DPWH?node-id=0-1&t=Q4546rASB3RKFu9V-1"
 							target="_blank" rel="noopener noreferrer" aria-label="Open DPWH redesign in Figma">
-							<img src="images/DPWH BG.jpg" alt="DPWH website redesign background">
+							<img src="images/DPWH BG.webp" alt="DPWH website redesign background" width="1000"
+								height="639" loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -544,7 +570,8 @@
 						<a class="project-visual" data-label="COMPILER"
 							href="https://github.com/franz-narp/TGP-PDF-Maker.git" target="_blank"
 							rel="noopener noreferrer" aria-label="Image PDF compiler">
-							<img src="images/Image to PDF.png" alt="Image PDF compiler background">
+							<img src="images/Image to PDF.webp" alt="Image PDF compiler background"
+								width="1000" height="667" loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -560,7 +587,8 @@
 						</div>
 						<a class="project-visual project-visual-wip" data-label="TRACKER" href="#project" data-wip-link
 							aria-label="Hobby Tracker project is still in WIP" title="🚧 Still in WIP">
-							<img src="images/WIP.jpg" alt="Hobby Tracker background">
+							<img src="images/WIP.webp" alt="Hobby Tracker background" width="612" height="485"
+								loading="lazy" decoding="async">
 						</a>
 					</article>
 
@@ -631,13 +659,13 @@
 		</section>
 	</main>
 	<div id="copy-toast" class="copy-toast" role="status" aria-live="polite" aria-atomic="true"></div>
-	<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
-	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
-	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
-	<script src="js/animated-scroll.js"></script>
-	<script src="js/nav-active.js"></script>
-	<script src="js/certificates-carousel.js"></script>
-	<script src="js/copy-email.js"></script>
+	<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+	<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+	<script src="js/animated-scroll.js" defer></script>
+	<script src="js/nav-active.js" defer></script>
+	<script src="js/certificates-carousel.js" defer></script>
+	<script src="js/copy-email.js" defer></script>
 </body>
 
 </html>
