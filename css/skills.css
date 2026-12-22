@@ -99,6 +99,15 @@
     filter: invert(1) drop-shadow(0 6px 14px rgba(70, 130, 255, 0.42));
 }
 
+.skill-item img.skill-icon-dark-fix {
+    filter: invert(1) hue-rotate(180deg) brightness(1.1);
+}
+
+.skill-card:hover .skill-item:hover img.skill-icon-dark-fix,
+.skill-item:hover img.skill-icon-dark-fix {
+    filter: invert(1) hue-rotate(180deg) brightness(1.15) drop-shadow(0 6px 14px rgba(70, 130, 255, 0.42));
+}
+
 .skill-item:hover p {
     color: var(--text-primary);
 }
